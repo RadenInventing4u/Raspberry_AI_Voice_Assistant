@@ -1,0 +1,21 @@
+# Kredensial & Variabel Lingkungan
+.env
+
+# Virtual Environment & Cache Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# File Log, Audio Sementara & Sampah
+jarvis.log
+*.mp3
+*.wav
+jgd-mfy0
+.vscode/
+
+# File Biner & Model Suara Berukuran Besar
+piper_tts/*.tar.gz
+piper_tts/*.onnx
+piper_tts/*.onnx.json
+piper_tts/piper
